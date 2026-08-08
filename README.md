@@ -1,6 +1,6 @@
 # Hi there! 👋 I'm Balram Dhaker
 
-"I'm a B.Tech student with a growing interest in data. This is my GitHub profile, where you'll find projects and repositories showing my work in Data Analytics, Business Analytics, and Data Engineering."
+I'm a B.Tech student with a growing interest in data. This is my GitHub profile, where you'll find projects and repositories showing my work in Data Analytics, Business Analytics, and Data Engineering.
 
 ---
 
