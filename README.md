@@ -1,43 +1,37 @@
 # Hi there! 👋 I'm Balram Dhaker
 
-I'm a B.Tech student at NIT Rourkela with an interest in Data Analytics, Business Analytics, and Data Engineering.
-I enjoy working with data, solving problems, and learning by building practical projects. Currently, I'm strengthening my skills in SQL, Python, Excel, and Power BI while exploring the fundamentals of Data Engineering and Machine Learning.
+"I'm a B.Tech student with a growing interest in data. This is my GitHub profile, where you'll find projects and repositories showing my work in Data Analytics, Business Analytics, and Data Engineering."
 
 ---
 
 ## 👨‍💻 About Me
 
 - 🎓 Pursuing B.Tech at **NIT Rourkela**
-- 📊 Interested in **Data Analytics & Business Analytics**
+- 📊 Actively building skills in Data Analytics, Business Analytics, and Data Engineering.
 - 🔄 Exploring **Data Engineering, ETL & Data Pipelines**
 - 🧮 Focused on **SQL, Python & Data Analysis**
-- 📈 Interested in using data to solve **real-world business problems**
+- 📈 Eager to apply theoretical knowledge to real-world data problems.
 
 ---
 
-## 🛠️ Technologies & Tools
+### 💻 Programming & Core Concepts
 
-### 🔹 Programming & Core Concepts
-
-- Python
-- SQL
-- Excel
-- Microsoft SQL Server (T-SQL)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![MS SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
 
 ### 📊 Data Analytics & Visualization
 
-- Power BI
-- Pandas
-- NumPy
-- Exploratory Data Analysis (EDA)
-- Data Visualization
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 
 ### 🔧 Tools
 
-- Git
-- GitHub
-- Jupyter Notebook
-- VS Code
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 ---
 ## 📫 Connect With Me
 
